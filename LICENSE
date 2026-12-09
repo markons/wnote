@@ -1,0 +1,69 @@
+wnote - Proprietary License
+
+Copyright (c) 2026 Gabor Markon. All rights reserved.
+
+1. Ownership
+
+   wnote, including its source code, documentation and all modified versions
+   (together, the "Software"), is and remains the property of Gabor Markon
+   (the "Author"). This license grants permission to use the Software; it
+   does not transfer ownership or any copyright in the Software.
+
+2. Licensee
+
+   This license is granted to Allianz Technology SE, Hungarian Branch, and
+   to its employees and contractors when they act on its behalf (the
+   "Licensee").
+
+3. Grant
+
+   The Author grants the Licensee a free, non-exclusive, non-transferable,
+   non-sublicensable license, for the Licensee's internal business purposes
+   only, to:
+
+   a) install, copy and run the Software on computers and servers that the
+      Licensee owns or controls;
+   b) modify the Software and create derivative versions of it for its own
+      internal use.
+
+4. Restrictions
+
+   Without the Author's prior written permission, the Licensee may not:
+
+   a) publish, sell, rent, lend, sublicense, distribute or otherwise make the
+      Software or any modified version available to any third party,
+      including other companies of the Allianz group;
+   b) offer the Software, or a service based on it, to third parties;
+   c) assign or transfer this license.
+
+5. Notices
+
+   This copyright notice and this license must be kept in all copies of the
+   Software and in all modified versions of it, in whole or in part.
+
+6. Everyone else
+
+   No one other than the Licensee receives any right to use, copy, modify or
+   distribute the Software. Being able to see the source code, for example on
+   GitHub, grants no such right. Anyone else who wants to use the Software
+   must ask the Author for written permission.
+
+7. No warranty
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. TO THE EXTENT
+   PERMITTED BY LAW, THE AUTHOR IS NOT LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY ARISING FROM OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+8. Termination
+
+   The Author may end this license by written notice if the Licensee breaches
+   it. Until then, and unless the Author ends it in this way, the license
+   remains in force without time limit.
+
+9. Governing law
+
+   This license is governed by the laws of Hungary.
+
+Contact for permissions: https://github.com/markons
